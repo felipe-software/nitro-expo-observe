@@ -1,0 +1,13 @@
+{
+  "name": "nitro-expo-observe-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*", "example"],
+  "scripts": {
+    "codegen": "bun run --cwd packages/nitro-expo-observe codegen",
+    "prepare:example": "bun run --cwd example prepare",
+    "collector": "bun example/collector.ts",
+    "typecheck": "bun run --filter '*' typecheck"
+  },
+  "devDependencies": { "@types/bun": "1.3.5", "typescript": "7.0.2" }
+}
