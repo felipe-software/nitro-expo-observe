@@ -1,0 +1,7 @@
+def moduleDirectory = file("$buildscript.sourceFile.parentFile")
+
+androidComponents {
+  onVariants(selector().all()) { variant ->
+    variant.sources.manifests.addStaticManifestFile("$moduleDirectory/src/main/AndroidManifest.xml")
+  }
+}

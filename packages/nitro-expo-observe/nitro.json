@@ -1,0 +1,8 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": ["expoobserve"],
+  "apple": { "moduleName": "NitroExpoObserve" },
+  "android": { "namespace": ["expoobserve"], "cxxLibName": "NitroExpoObserve" },
+  "ignorePaths": ["**/node_modules", "**/.build", "**/.swiftpm"]
+}
